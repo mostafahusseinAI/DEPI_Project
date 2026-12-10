@@ -1,10 +1,10 @@
 # DEPI_Project
 Team III Project 
 
-|Name | email |
+|Name | email | Phone Number
 |---|---|
-| poulus khozam | poulus.khozam@gmail.com |
-|   |   |
+| poulus khozam | poulus.khozam@gmail.com | 01287478227
+| Mostafa Hussein Mahmoud  | most1bo5a9@gmail.com  | 01001518445
 |   |   |
 |   |   |
 |   |   |
